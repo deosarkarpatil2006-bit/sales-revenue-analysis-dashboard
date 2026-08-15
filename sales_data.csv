@@ -1,0 +1,81 @@
+Date,Region,Category,Product,Quantity,Unit Price,Discount %,Revenue,Profit,Salesperson
+2026-06-13,South,Electronics,Wireless Headphones,1,120,5.0,114.0,32.4,Diya
+2026-02-05,North,Electronics,Wireless Headphones,11,120,10.0,1188.0,290.4,Rohan
+2026-04-19,South,Electronics,Laptop Pro 14,1,950,0,950,304.0,Diya
+2026-05-10,South,Electronics,Monitor 24,1,220,10.0,198.0,48.4,Isha
+2026-06-16,West,Accessories,USB-C Hub,7,45,2.0,308.7,94.5,Rohan
+2026-03-13,East,Electronics,Laptop Pro 14,3,950,8.0,2622.0,684.0,Kabir
+2026-02-09,North,Furniture,Office Chair,6,210,0,1260,403.2,Anaya
+2026-01-25,East,Stationery,Notebook Pack,6,25,10.0,135.0,33.0,Aarav
+2026-07-06,West,Accessories,Backpack,9,55,0,495,158.4,Aarav
+2026-05-22,East,Furniture,Standing Desk,11,360,10.0,3564.0,871.2,Rohan
+2026-02-19,East,Electronics,Wireless Headphones,1,120,2.0,117.6,36.0,Aarav
+2026-03-01,West,Electronics,Wireless Headphones,7,120,5.0,798.0,226.8,Isha
+2026-04-04,South,Electronics,Smart Watch,6,180,5.0,1026.0,291.6,Isha
+2026-03-10,South,Electronics,Wireless Headphones,10,120,2.0,1176.0,360.0,Diya
+2026-04-29,South,Stationery,Premium Pen Set,5,18,10.0,81.0,19.8,Isha
+2026-03-25,East,Electronics,Laptop Pro 14,4,950,0,3800,1216.0,Anaya
+2026-03-10,East,Electronics,Wireless Headphones,4,120,10.0,432.0,105.6,Diya
+2026-06-17,South,Accessories,Backpack,7,55,8.0,354.2,92.4,Kabir
+2026-02-05,East,Furniture,Office Chair,12,210,10.0,2268.0,554.4,Isha
+2026-05-30,East,Stationery,Premium Pen Set,10,18,8.0,165.6,43.2,Diya
+2026-02-05,North,Accessories,USB-C Hub,8,45,0,360,115.2,Aarav
+2026-02-09,North,Electronics,Smart Watch,11,180,8.0,1821.6,475.2,Anaya
+2026-04-08,East,Electronics,Monitor 24,8,220,10.0,1584.0,387.2,Rohan
+2026-01-03,East,Electronics,Wireless Headphones,11,120,10.0,1188.0,290.4,Isha
+2026-03-29,South,Electronics,Wireless Headphones,5,120,8.0,552.0,144.0,Anaya
+2026-01-01,North,Furniture,Standing Desk,9,360,2.0,3175.2,972.0,Isha
+2026-03-18,South,Accessories,USB-C Hub,10,45,2.0,441.0,135.0,Kabir
+2026-07-15,North,Electronics,Smart Watch,9,180,10.0,1458.0,356.4,Rohan
+2026-03-24,East,Accessories,Backpack,1,55,0,55,17.6,Kabir
+2026-03-03,North,Electronics,Laptop Pro 14,4,950,10.0,3420.0,836.0,Aarav
+2026-07-07,South,Accessories,Backpack,2,55,10.0,99.0,24.2,Diya
+2026-06-18,East,Accessories,Backpack,9,55,2.0,485.1,148.5,Rohan
+2026-06-05,South,Stationery,Premium Pen Set,4,18,10.0,64.8,15.84,Isha
+2026-03-21,West,Stationery,Premium Pen Set,11,18,5.0,188.1,53.46,Rohan
+2026-04-26,North,Electronics,Wireless Headphones,4,120,2.0,470.4,144.0,Kabir
+2026-01-06,South,Electronics,Monitor 24,9,220,2.0,1940.4,594.0,Aarav
+2026-01-19,North,Electronics,Laptop Pro 14,4,950,0,3800,1216.0,Kabir
+2026-01-19,West,Accessories,USB-C Hub,4,45,5.0,171.0,48.6,Diya
+2026-05-19,West,Electronics,Smart Watch,12,180,10.0,1944.0,475.2,Diya
+2026-07-20,North,Accessories,Backpack,7,55,2.0,377.3,115.5,Aarav
+2026-06-18,West,Stationery,Premium Pen Set,6,18,8.0,99.36,25.92,Anaya
+2026-07-06,North,Electronics,Laptop Pro 14,11,950,0,10450,3344.0,Anaya
+2026-07-06,South,Stationery,Notebook Pack,2,25,2.0,49.0,15.0,Diya
+2026-05-18,South,Accessories,Backpack,3,55,8.0,151.8,39.6,Kabir
+2026-04-29,North,Furniture,Office Chair,2,210,8.0,386.4,100.8,Aarav
+2026-06-16,South,Accessories,USB-C Hub,1,45,0,45,14.4,Diya
+2026-04-15,West,Accessories,Backpack,8,55,2.0,431.2,132.0,Aarav
+2026-02-12,East,Stationery,Premium Pen Set,1,18,8.0,16.56,4.32,Anaya
+2026-03-15,West,Stationery,Premium Pen Set,12,18,10.0,194.4,47.52,Diya
+2026-02-18,North,Furniture,Standing Desk,4,360,0,1440,460.8,Isha
+2026-03-22,West,Electronics,Laptop Pro 14,1,950,10.0,855.0,209.0,Rohan
+2026-05-16,North,Electronics,Smart Watch,1,180,10.0,162.0,39.6,Diya
+2026-01-18,West,Electronics,Monitor 24,2,220,2.0,431.2,132.0,Aarav
+2026-05-26,North,Furniture,Office Chair,10,210,10.0,1890.0,462.0,Rohan
+2026-01-21,East,Stationery,Premium Pen Set,11,18,10.0,178.2,43.56,Kabir
+2026-02-22,West,Stationery,Notebook Pack,4,25,5.0,95.0,27.0,Diya
+2026-06-21,North,Furniture,Standing Desk,8,360,5.0,2736.0,777.6,Aarav
+2026-04-28,North,Electronics,Monitor 24,10,220,0,2200,704.0,Rohan
+2026-02-24,East,Accessories,USB-C Hub,5,45,2.0,220.5,67.5,Aarav
+2026-03-04,West,Stationery,Notebook Pack,5,25,2.0,122.5,37.5,Rohan
+2026-06-30,North,Furniture,Standing Desk,10,360,10.0,3240.0,792.0,Isha
+2026-07-29,South,Accessories,USB-C Hub,5,45,0,225,72.0,Kabir
+2026-01-30,South,Electronics,Wireless Headphones,12,120,10.0,1296.0,316.8,Kabir
+2026-03-14,South,Electronics,Monitor 24,4,220,5.0,836.0,237.6,Isha
+2026-06-12,East,Furniture,Standing Desk,9,360,8.0,2980.8,777.6,Aarav
+2026-01-24,North,Stationery,Premium Pen Set,5,18,0,90,28.8,Kabir
+2026-07-17,South,Electronics,Smart Watch,11,180,5.0,1881.0,534.6,Isha
+2026-04-24,North,Accessories,USB-C Hub,12,45,8.0,496.8,129.6,Aarav
+2026-01-20,East,Electronics,Smart Watch,9,180,0,1620,518.4,Rohan
+2026-05-22,North,Electronics,Smart Watch,7,180,2.0,1234.8,378.0,Kabir
+2026-04-04,South,Electronics,Laptop Pro 14,6,950,2.0,5586.0,1710.0,Isha
+2026-01-27,South,Stationery,Notebook Pack,9,25,8.0,207.0,54.0,Diya
+2026-02-11,South,Electronics,Smart Watch,7,180,0,1260,403.2,Isha
+2026-03-27,East,Stationery,Premium Pen Set,11,18,2.0,194.04,59.4,Diya
+2026-07-21,West,Electronics,Wireless Headphones,7,120,0,840,268.8,Diya
+2026-02-21,South,Accessories,Backpack,6,55,5.0,313.5,89.1,Diya
+2026-01-07,East,Furniture,Office Chair,7,210,5.0,1396.5,396.9,Aarav
+2026-07-17,West,Furniture,Standing Desk,6,360,10.0,1944.0,475.2,Isha
+2026-05-18,East,Stationery,Notebook Pack,1,25,0,25,8.0,Diya
+2026-05-29,West,Furniture,Standing Desk,1,360,0,360,115.2,Kabir
